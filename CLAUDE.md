@@ -3,7 +3,7 @@
 ## Überblick
 
 Zweite, komplett eigenständige Umsetzung der Swan-Calisthenics-Community-Website
-aus `C:\Source\home` — gleiche Bilder, gleiche Texte, aber ein völlig anderes,
+aus `C:\Source\Swancalisthenics\home` — gleiche Bilder, gleiche Texte, aber ein völlig anderes,
 selbst entworfenes visuelles Design ("Aurora Glassmorphism": helle Basis,
 bewegte Farbverlauf-Blobs im Hintergrund, durchgängige Frosted-Glass-Karten).
 Reines statisches HTML5/CSS3/Vanilla-JS ohne Build-Schritt, kein npm/node,
@@ -2262,8 +2262,8 @@ veröffentlicht. Der Wechsel dev → home hat am 23.09.2026 stattgefunden
 
 | Repo | Adresse | Lokal | Rolle |
 |---|---|---|---|
-| `dev` (dieses Repo) | `swancalisthenics.github.io/dev/` | `C:\Source\Git\new-swan-design` | Aktive Entwicklungsversion, bleibt dauerhaft bestehen |
-| `home` | **`https://swancalisthenics.ch/`** (eigene Domain) | `C:\Source\Git\swancalisthenics-home` | Live-Website, übernimmt jeweils den stabilen Stand aus `dev` |
+| `dev` (dieses Repo) | `swancalisthenics.github.io/dev/` | `C:\Source\Swancalisthenics\dev` | Aktive Entwicklungsversion, bleibt dauerhaft bestehen |
+| `home` | **`https://swancalisthenics.ch/`** (eigene Domain) | `C:\Source\Swancalisthenics\home` | Live-Website, übernimmt jeweils den stabilen Stand aus `dev` |
 | `old` | `swancalisthenics.github.io/old/` (Pages nicht aktiv, 404) | `C:\Source\Git\swancalisthenics-old` | Archiv der ursprünglichen Seite vor dem Redesign |
 
 **Eigene Domain `swancalisthenics.ch` (seit 30.09.2026):** Domain und
