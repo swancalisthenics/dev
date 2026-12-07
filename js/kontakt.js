@@ -42,7 +42,14 @@ async function handleKontaktSubmit(event) {
         const kategorie = document.getElementById('form-kategorie').value;
         const nachricht = document.getElementById('form-message').value;
 
-        const { error } = await supabaseClient
+        let client;
+        try {
+            client = await ladeSupabase();
+        } catch (ladeFehler) {
+            showToast(ladeFehler.message);
+            return false;
+        }
+        const { error } = await client
             .from('kontakt_nachrichten')
             .insert({ name, email, kategorie, nachricht });
 

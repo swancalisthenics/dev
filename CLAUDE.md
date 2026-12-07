@@ -2233,6 +2233,35 @@ new-swan-design/
         `--aurora-red`.
     - **Hinweis unter dem Countdown:** "WhatsApp-Gruppe" und "Instagram"
       sind jetzt Links (`.times-note a`, unterstrichen, `--accent-text`).
+    - **Supabase nur noch bei Bedarf laden (7.12.2026):** supabase-js
+      (rund 220 KB JavaScript, 49 KB gzip) lud bisher jeder Besucher auf
+      jeder Seite, gebraucht wird es aber nur fuer Login/Mitgliederbereich.
+      Der feste `<script>`-Tag fuer das CDN steht jetzt nur noch auf den
+      Seiten, die beim Aufruf sofort den Login pruefen (`mein-profil`,
+      `mitglieder`, `postfach`, `trainings-anmeldung`, `verein`). Alle
+      anderen Seiten laden die Bibliothek ueber `ladeSupabase()`
+      (`js/supabase-client.js`, gibt ein Promise mit dem Client zurueck)
+      nach: sofort, wenn eine Session in `localStorage`
+      (`sb-auffdqkkeempnaygdtrl-auth-token`) liegt oder die URL einen
+      Einladungs-/Recovery-Token bzw. Fehler enthaelt, sonst beim Oeffnen
+      des Login-Modals bzw. beim Absenden von Login, Zugang-anfragen und
+      Kontaktformular. `supabaseClient` ist deshalb `var` und bis dahin
+      `undefined`. Code, der beim Laden auf Supabase reagieren soll,
+      registriert sich ueber `supabaseBereit(client => ...)` (laeuft
+      sofort oder sobald geladen); Handler holen den Client mit
+      `await ladeSupabase()`. **Neue Seiten:** CDN-Tag nur, wenn die Seite
+      beim Laden einen Login braucht (`initAuthGate()`), sonst weglassen.
+      Startseite ohne Login: rund 236 KB statt 450 KB unkomprimiert.
+    - **Profil-Code aus `main.js` ausgelagert (7.12.2026):** Alles, was nur
+      "Mein Profil" braucht (Formular laden/leeren/speichern, Profilbild
+      hochladen/archivieren/entfernen, Passwort aendern, Link-Pruefung,
+      Info-Sprechblasen, `initAuthGate('profileLayout', ...)`), liegt jetzt in
+      `js/mein-profil.js` und wird nur von `pages/mein-profil.html` (nach
+      `main.js`) geladen - gleiches Muster wie `js/mitglieder.js`. `main.js`
+      dadurch 51 KB -> 39 KB auf jeder Seite. In `main.js` bleibt alles, was
+      mehrere Seiten nutzen (`initAuthGate()`, `showToast()`,
+      `togglePasswordVisibility()` fuer das Login-Modal usw.). Neue
+      Profil-Funktionen kommen in `js/mein-profil.js`.
     - **Nicht im Code, vom Verein selbst zu erledigen:** Google Search
       Console für `swancalisthenics.ch` (Bestätigung per TXT-Eintrag bei
       Infomaniak, danach Sitemap einreichen), Google-Unternehmensprofil
