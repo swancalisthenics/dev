@@ -181,6 +181,8 @@ new-swan-design/
      Datum hergeleitet (18. Community Workout = Sonntag 1.11.2026).
    - `Gruppenbild_8.11.2026` (Halle Au): Original 1639×927, `_gross.jpg` in
      Originalgrösse, `_klein.webp` 640×362.
+   - `Gruppenbild_6.12.2026` (Halle Au): Original 2796×1290 (WhatsApp),
+     `_gross.jpg` 1920×886, `_klein.webp` 640×295.
    Jedes `<img
    class="slide-img">` trägt `src` (kleine Vorschau) und `data-large` (für
    die Lightbox) getrennt, damit die Vorschau immer klein bleibt und nur
