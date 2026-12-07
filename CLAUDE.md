@@ -184,6 +184,10 @@ new-swan-design/
    - `Gruppenbild_6.12.2026` (Halle Au): Original 2796×1290 (WhatsApp) mit
      schwarzen Rändern links/rechts, auf 2469×1290 zugeschnitten,
      `_gross.jpg` 1920×1003, `_klein.webp` 640×334.
+   - `Gruppenbild_29.11.2026` (Halle): Original nur 1016×562, `_gross.jpg` in
+     Originalgrösse (nicht hochskaliert), `_klein.webp` 640×354.
+   - `Gruppenbild_15.11.2026` (Halle): Original 1600×919, `_gross.jpg` in
+     Originalgrösse, `_klein.webp` 640×368.
    Jedes `<img
    class="slide-img">` trägt `src` (kleine Vorschau) und `data-large` (für
    die Lightbox) getrennt, damit die Vorschau immer klein bleibt und nur
