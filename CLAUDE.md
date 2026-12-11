@@ -2639,8 +2639,10 @@ umsetzen, ohne dass die fehlende Info vorliegt:
    kommt beim Neuladen wieder) und erste Zeile im Verein-Hub, beide verlinken
    auf das Microsoft-Forms-Formular "Willkommen in der Swan Familie!"
    (ersetzt den vorherigen Google-Forms-Link). Zuerst nur in dev
-   (17.10./8.11.2026), seit 15.11.2026 auch in home. Im Formular selbst
-   zeigen die PDF-Links auf Statuten/Datenschutz noch auf
+   (17.10./8.11.2026), am 15.11.2026 kurz auch in home, am 17.11.2026 dort
+   per `git revert` wieder entfernt und seit 11.12.2026 auf Wunsch
+   endgueltig auch in home. Im Formular selbst zeigen die PDF-Links auf
+   Statuten/Datenschutz noch auf
    swancalisthenics.github.io/home bzw. /dev statt auf swancalisthenics.ch.
 2. **TikTok-Links von Ale und Louie aktualisieren** - die Instagram-Links
    sind erledigt, TikTok steht noch auf `@alecalisthenic.s` bzw.
