@@ -2641,7 +2641,13 @@ umsetzen, ohne dass die fehlende Info vorliegt:
    (ersetzt den vorherigen Google-Forms-Link). Zuerst nur in dev
    (17.10./8.11.2026), am 15.11.2026 kurz auch in home, am 17.11.2026 dort
    per `git revert` wieder entfernt und seit 11.12.2026 auf Wunsch
-   endgueltig auch in home. Im Formular selbst zeigen die PDF-Links auf
+   endgueltig auch in home. **Bis Ende 2026 "fuer 2027":** Banner-Text,
+   Banner-Button und Verein-Zeile zeigen "Jetzt Mitglied fuer 2027 werden!"
+   (`[data-bis-2027]`), die bisherige Fassung steht daneben versteckt
+   (`[data-ab-2027] hidden`). `schalteMitgliedTexteUm()` in `js/main.js`
+   schaltet ab dem 1.1.2027 (Browser-Datum) automatisch um, ohne neuen
+   Push. Gegen Ende 2027 fuer 2028 dasselbe Muster wiederverwenden.
+   Im Formular selbst zeigen die PDF-Links auf
    Statuten/Datenschutz noch auf
    swancalisthenics.github.io/home bzw. /dev statt auf swancalisthenics.ch.
 2. **TikTok-Links von Ale und Louie aktualisieren** - die Instagram-Links

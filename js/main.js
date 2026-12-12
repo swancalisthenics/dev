@@ -967,6 +967,15 @@ if (trainingCountdownEl) {
 }
 
 
+// --- "Mitglied fuer 2027"-Texte --- Bis Ende 2026 gilt eine Anmeldung erst
+// fuer 2027 ([data-bis-2027] sichtbar). Ab dem 1.1.2027 schaltet die Seite
+// von selbst auf die normale Fassung ([data-ab-2027]) um, ohne neuen Push.
+(function schalteMitgliedTexteUm() {
+    if (new Date() < new Date(2027, 0, 1)) return;
+    document.querySelectorAll('[data-bis-2027]').forEach(el => { el.hidden = true; });
+    document.querySelectorAll('[data-ab-2027]').forEach(el => { el.hidden = false; });
+})();
+
 // --- "Jetzt Mitglied werden"-Banner (nur Startseite) --- Faehrt kurz nach dem
 // Laden ein und bleibt stehen. Wegwischen nach oben (Touch oder Maus) bzw. X
 // blendet ihn aus - bewusst ohne Speicherung, nach jedem Neuladen ist er
