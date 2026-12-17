@@ -184,6 +184,8 @@ new-swan-design/
    - `Gruppenbild_6.12.2026` (Halle Au): Original 2796×1290 (WhatsApp) mit
      schwarzen Rändern links/rechts, auf 2469×1290 zugeschnitten,
      `_gross.jpg` 1920×1003, `_klein.webp` 640×334.
+   - `Gruppenbild_13.12.2026` (Halle): Original nur 901×588 (per Chat geschickt),
+     `_gross.jpg` in Originalgrösse (nicht hochskaliert), `_klein.webp` 640×418.
    - `Gruppenbild_29.11.2026` (Halle): Original nur 1016×562, `_gross.jpg` in
      Originalgrösse (nicht hochskaliert), `_klein.webp` 640×354.
    - `Gruppenbild_15.11.2026` (Halle): Original 1600×919, `_gross.jpg` in
